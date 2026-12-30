@@ -1,0 +1,16 @@
+{
+  "name": "Slotify — School Timetable Generator",
+  "short_name": "Slotify",
+  "description": "Daily-master school timetable generator for CBSE, ICSE, and State Board schools.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F8FA",
+  "theme_color": "#1F3A5F",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

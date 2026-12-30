@@ -1,0 +1,15 @@
+School,Bharati Vidya Mandir Senior Secondary School,Academic Year,2026-27
+Teacher,Dr. Kavita Nair 1 (MS1),Type,Full-Time
+Weekly Load,30 / 32,Max/Day,7,Week,Week A
+
+Shift,Slot,Time,MON,TUE,WED,THU,FRI
+Morning Shift (Classes 5-10),Period 1,08:00-08:40,8-B - Science,8-B - Science,8-B - Science,8-B - Science,8-B - Science
+Morning Shift (Classes 5-10),Period 2,08:40-09:20,FREE,FREE,FREE,FREE,FREE
+Morning Shift (Classes 5-10),Period 3,09:20-10:00,10-A - Science,10-A - Science,5-A - Science,10-A - Science,10-A - Science
+Morning Shift (Classes 5-10),Period 4,10:00-10:40,6-C - Science,6-C - Science,6-C - Science,5-A - Science,5-A - Science
+Morning Shift (Classes 5-10),Period 5,11:10-11:50,8-B - Science,10-A - Science Practical [Composite Science Lab] {2P},FREE,6-C - Science,10-A - Science
+Morning Shift (Classes 5-10),Period 6,11:50-12:30,6-C - Science,10-A - Science Practical [Composite Science Lab] {2P},6-C - Science Practical [Composite Science Lab] {2P},8-B - Science Practical [Composite Science Lab] {2P},6-C - Science
+Morning Shift (Classes 5-10),Period 7,12:30-13:10,5-A - Science,FREE,6-C - Science Practical [Composite Science Lab] {2P},8-B - Science Practical [Composite Science Lab] {2P},5-A - Science
+Morning Shift (Classes 5-10),Period 8,13:10-13:50,FREE,5-A - Science,10-A - Science,FREE,FREE
+
+Daily Total,,,6,6,6,6,6

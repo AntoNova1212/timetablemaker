@@ -1,0 +1,15 @@
+School,Bharati Vidya Mandir Senior Secondary School,Academic Year,2026-27
+Class/Section,10-A,Shift,Morning Shift (Classes 5-10)
+Class Teacher,Mr. Suresh Iyer 1,Week,Week A
+
+Slot,Time,MON,TUE,WED,THU,FRI
+Morning Assembly,07:45-08:00,MORNING ASSEMBLY,MORNING ASSEMBLY,MORNING ASSEMBLY,MORNING ASSEMBLY,MORNING ASSEMBLY
+Period 1,08:00-08:40,Social Science (MT1),Social Science (MT1),Social Science (MT1),Social Science (MT1),Social Science (MT1)
+Period 2,08:40-09:20,Mathematics (MM1),Computer Science (MC1),English (ME4),2nd Lang (HIN/SAN/FRE),Mathematics (MM1)
+Period 3,09:20-10:00,Science (MS1),Science (MS1),Physical Education (PG1) [Sports Ground],Science (MS1),Science (MS1)
+Period 4,10:00-10:40,Mathematics (MM1),2nd Lang (HIN/SAN/FRE),Mathematics (MM1),2nd Lang (HIN/SAN/FRE),Computer Science (MC1)
+Lunch Break,10:40-11:10,LUNCH BREAK,LUNCH BREAK,LUNCH BREAK,LUNCH BREAK,LUNCH BREAK
+Period 5,11:10-11:50,English (ME4),Science Practical (MS1) [Composite Science Lab] {2P},Mathematics (MM1),English (ME4),Science (MS1)
+Period 6,11:50-12:30,Computer Lab (MC1) [Computer Lab] {2P},Science Practical (MS1) [Composite Science Lab] {2P},Computer Science (MC1),Mathematics (MM1),Physical Education (PG1) [Sports Ground]
+Period 7,12:30-13:10,Computer Lab (MC1) [Computer Lab] {2P},Mathematics (MM1),2nd Lang (HIN/SAN/FRE),English (ME4),2nd Lang (HIN/SAN/FRE)
+Period 8,13:10-13:50,Art & Music (AR2) [Art & Music Studio],English (ME4),Science (MS1),Art & Music (AR2) [Art & Music Studio],English (ME4)

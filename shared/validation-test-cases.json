@@ -1,0 +1,261 @@
+{
+  "description": "Shared Daily-Master validation test cases executed identically by both Python (backend) and TypeScript (frontend) validators.",
+  "baseInput": {
+    "schoolName": "Slotify Test Vidyalaya",
+    "academicYear": "2026-27",
+    "boardPreset": "CBSE",
+    "workingDays": ["MON", "TUE", "WED", "THU", "FRI", "SAT"],
+    "shifts": [
+      {
+        "id": "shift_morning",
+        "name": "Morning Shift",
+        "startMin": 480,
+        "endMin": 765,
+        "weekdayPeriods": 6,
+        "saturdayPeriods": 3,
+        "slots": [
+          { "index": 0, "kind": "ASSEMBLY", "label": "Assembly", "startMin": 480, "endMin": 495 },
+          { "index": 1, "periodNumber": 1, "kind": "PERIOD", "label": "Period 1", "startMin": 495, "endMin": 535 },
+          { "index": 2, "periodNumber": 2, "kind": "PERIOD", "label": "Period 2", "startMin": 535, "endMin": 575 },
+          { "index": 3, "periodNumber": 3, "kind": "PERIOD", "label": "Period 3", "startMin": 575, "endMin": 615 },
+          { "index": 4, "kind": "LUNCH", "label": "Lunch Break", "startMin": 615, "endMin": 645 },
+          { "index": 5, "periodNumber": 4, "kind": "PERIOD", "label": "Period 4", "startMin": 645, "endMin": 685 },
+          { "index": 6, "periodNumber": 5, "kind": "PERIOD", "label": "Period 5", "startMin": 685, "endMin": 725 },
+          { "index": 7, "periodNumber": 6, "kind": "PERIOD", "label": "Period 6", "startMin": 725, "endMin": 765 }
+        ]
+      },
+      {
+        "id": "shift_afternoon",
+        "name": "Afternoon Shift",
+        "startMin": 730,
+        "endMin": 890,
+        "weekdayPeriods": 4,
+        "saturdayPeriods": 2,
+        "slots": [
+          { "index": 1, "periodNumber": 1, "kind": "PERIOD", "label": "Period 1", "startMin": 730, "endMin": 770 },
+          { "index": 2, "periodNumber": 2, "kind": "PERIOD", "label": "Period 2", "startMin": 770, "endMin": 810 },
+          { "index": 3, "periodNumber": 3, "kind": "PERIOD", "label": "Period 3", "startMin": 810, "endMin": 850 },
+          { "index": 4, "periodNumber": 4, "kind": "PERIOD", "label": "Period 4", "startMin": 850, "endMin": 890 }
+        ]
+      }
+    ],
+    "resources": [
+      { "id": "res_lab", "name": "Science Lab", "type": "LAB", "capacity": 1 },
+      { "id": "res_ground", "name": "Sports Ground", "type": "PLAYGROUND", "capacity": 2 }
+    ],
+    "sections": [
+      { "id": "sec_10a", "shiftId": "shift_morning", "grade": "10", "name": "10-A", "classTeacherId": "t_1", "classTeacherPeriod": 1 },
+      { "id": "sec_10b", "shiftId": "shift_morning", "grade": "10", "name": "10-B", "classTeacherId": "t_2", "classTeacherPeriod": 1 },
+      { "id": "sec_4a", "shiftId": "shift_afternoon", "grade": "4", "name": "4-A", "classTeacherId": "t_3", "classTeacherPeriod": 1 }
+    ],
+    "subjects": [
+      { "id": "sub_math", "name": "Mathematics", "shortCode": "MAT", "color": "#dbeafe", "category": "CORE", "defaultBlockSize": 1 },
+      { "id": "sub_sci", "name": "Science", "shortCode": "SCI", "color": "#dcfce7", "category": "CORE", "defaultBlockSize": 1 },
+      { "id": "sub_lab", "name": "Science Lab", "shortCode": "LAB", "color": "#fef3c7", "category": "LAB", "defaultBlockSize": 2, "requiredResourceId": "res_lab" },
+      { "id": "sub_art", "name": "Art", "shortCode": "ART", "color": "#fce7f3", "category": "ACTIVITY", "defaultBlockSize": 1 },
+      { "id": "sub_pe", "name": "PE", "shortCode": "PE", "color": "#ffedd5", "category": "ACTIVITY", "defaultBlockSize": 1, "requiredResourceId": "res_ground" },
+      { "id": "sub_hin", "name": "Hindi", "shortCode": "HIN", "color": "#ede9fe", "category": "LANGUAGE", "defaultBlockSize": 1 },
+      { "id": "sub_san", "name": "Sanskrit", "shortCode": "SAN", "color": "#f3e8ff", "category": "LANGUAGE", "defaultBlockSize": 1 }
+    ],
+    "teachers": [
+      {
+        "id": "t_1",
+        "name": "Mrs. Sharma",
+        "shortCode": "SH",
+        "subjectIds": ["sub_math", "sub_lab", "sub_art"],
+        "eligibleGrades": ["10", "4"],
+        "allowedShiftIds": ["shift_morning", "shift_afternoon"],
+        "maxPeriodsPerDay": 4,
+        "maxPeriodsPerWeek": 12,
+        "maxConsecutivePeriods": 2,
+        "isGuest": false,
+        "availability": null
+      },
+      {
+        "id": "t_2",
+        "name": "Mr. Verma",
+        "shortCode": "VR",
+        "subjectIds": ["sub_sci", "sub_hin", "sub_pe"],
+        "eligibleGrades": ["10"],
+        "allowedShiftIds": ["shift_morning"],
+        "maxPeriodsPerDay": 3,
+        "maxPeriodsPerWeek": 18,
+        "maxConsecutivePeriods": 3,
+        "isGuest": false,
+        "availability": null
+      },
+      {
+        "id": "t_3",
+        "name": "Ms. Iyer (Guest)",
+        "shortCode": "IY",
+        "subjectIds": ["sub_san", "sub_art", "sub_pe"],
+        "eligibleGrades": ["10", "4"],
+        "allowedShiftIds": ["shift_morning", "shift_afternoon"],
+        "maxPeriodsPerDay": 3,
+        "maxPeriodsPerWeek": 10,
+        "maxConsecutivePeriods": 3,
+        "isGuest": true,
+        "availability": {
+          "MON": [{ "startMin": 495, "endMin": 615 }],
+          "TUE": [{ "startMin": 495, "endMin": 615 }],
+          "WED": [{ "startMin": 495, "endMin": 615 }]
+        }
+      }
+    ],
+    "requirements": [
+      { "id": "req_1", "sectionId": "sec_10a", "subjectId": "sub_math", "periodsPerDay": 1, "blockSize": 1, "teacherId": "t_1" },
+      { "id": "req_sat_pin", "sectionId": "sec_10a", "subjectId": "sub_pe", "periodsPerDay": 1, "blockSize": 1, "daysPerWeek": 3, "pinToSaturday": true, "teacherId": "t_2" }
+    ],
+    "electiveGroups": [],
+    "lockedPlacements": []
+  },
+  "cases": [
+    {
+      "name": "valid_split_day_pairing_and_cross_shift_non_overlap",
+      "description": "Art (Mon-Wed) and PE (Thu-Sat) share Period 2 cleanly; t_1 teaches 10-A Art Mon-Wed & 10-B Art Thu-Sat in P2 AND 4-A Afternoon P2 non-overlapping.",
+      "inputOverrides": {},
+      "placements": [
+        { "id": "p1", "shiftId": "shift_morning", "periodNumber": 2, "blockSpan": 1, "days": ["MON", "TUE", "WED"], "sectionIds": ["sec_10a"], "subjectIds": ["sub_art"], "teacherIds": ["t_1"], "resourceIds": [] },
+        { "id": "p2", "shiftId": "shift_morning", "periodNumber": 2, "blockSpan": 1, "days": ["THU", "FRI", "SAT"], "sectionIds": ["sec_10a"], "subjectIds": ["sub_pe"], "teacherIds": ["t_2"], "resourceIds": ["res_ground"] },
+        { "id": "p3", "shiftId": "shift_morning", "periodNumber": 2, "blockSpan": 1, "days": ["THU", "FRI", "SAT"], "sectionIds": ["sec_10b"], "subjectIds": ["sub_art"], "teacherIds": ["t_1"], "resourceIds": [] },
+        { "id": "p4", "shiftId": "shift_afternoon", "periodNumber": 2, "blockSpan": 1, "days": ["MON", "TUE"], "sectionIds": ["sec_4a"], "subjectIds": ["sub_math"], "teacherIds": ["t_1"], "resourceIds": [] }
+      ],
+      "expectedHardCodes": [],
+      "expectedSoftCodes": []
+    },
+    {
+      "name": "split_day_section_overlap_clash",
+      "description": "Two split slices in 10-A Period 2 overlap on WED.",
+      "inputOverrides": {},
+      "placements": [
+        { "id": "p1", "shiftId": "shift_morning", "periodNumber": 2, "blockSpan": 1, "days": ["MON", "TUE", "WED"], "sectionIds": ["sec_10a"], "subjectIds": ["sub_art"], "teacherIds": ["t_1"], "resourceIds": [] },
+        { "id": "p2", "shiftId": "shift_morning", "periodNumber": 2, "blockSpan": 1, "days": ["WED", "THU", "FRI"], "sectionIds": ["sec_10a"], "subjectIds": ["sub_pe"], "teacherIds": ["t_2"], "resourceIds": ["res_ground"] }
+      ],
+      "expectedHardCodes": ["SECTION_CLASH"],
+      "expectedSoftCodes": []
+    },
+    {
+      "name": "split_day_teacher_overlap_clash",
+      "description": "Same teacher teaches 10-A (Mon-Wed) and 10-B (Wed-Fri) in Period 2 — clashes on WED.",
+      "inputOverrides": {},
+      "placements": [
+        { "id": "p1", "shiftId": "shift_morning", "periodNumber": 2, "blockSpan": 1, "days": ["MON", "TUE", "WED"], "sectionIds": ["sec_10a"], "subjectIds": ["sub_art"], "teacherIds": ["t_1"], "resourceIds": [] },
+        { "id": "p2", "shiftId": "shift_morning", "periodNumber": 2, "blockSpan": 1, "days": ["WED", "THU", "FRI"], "sectionIds": ["sec_10b"], "subjectIds": ["sub_art"], "teacherIds": ["t_1"], "resourceIds": [] }
+      ],
+      "expectedHardCodes": ["TEACHER_CLASH"],
+      "expectedSoftCodes": []
+    },
+    {
+      "name": "cross_shift_overlap_teacher_clash",
+      "description": "Morning P6 (725-765) overlaps Afternoon P1 (730-770) on MON-FRI.",
+      "inputOverrides": {},
+      "placements": [
+        { "id": "p1", "shiftId": "shift_morning", "periodNumber": 6, "blockSpan": 1, "days": ["MON", "TUE"], "sectionIds": ["sec_10a"], "subjectIds": ["sub_math"], "teacherIds": ["t_1"], "resourceIds": [] },
+        { "id": "p2", "shiftId": "shift_afternoon", "periodNumber": 1, "blockSpan": 1, "days": ["TUE", "WED"], "sectionIds": ["sec_4a"], "subjectIds": ["sub_math"], "teacherIds": ["t_1"], "resourceIds": [] }
+      ],
+      "expectedHardCodes": ["TEACHER_CLASH"],
+      "expectedSoftCodes": []
+    },
+    {
+      "name": "elective_move_clashes_in_one_of_its_sections",
+      "description": "Parallel elective for 10-A & 10-B at Period 1 clashes with 10-B's existing Period 1 lesson.",
+      "inputOverrides": {},
+      "placements": [
+        { "id": "p_elec", "shiftId": "shift_morning", "periodNumber": 1, "blockSpan": 1, "days": ["MON", "TUE", "WED", "THU", "FRI"], "sectionIds": ["sec_10a", "sec_10b"], "subjectIds": ["sub_hin", "sub_san"], "teacherIds": ["t_2", "t_3"], "resourceIds": [], "electiveGroupId": "eg_lang" },
+        { "id": "p_10b", "shiftId": "shift_morning", "periodNumber": 1, "blockSpan": 1, "days": ["MON", "TUE", "WED", "THU", "FRI"], "sectionIds": ["sec_10b"], "subjectIds": ["sub_math"], "teacherIds": ["t_1"], "resourceIds": [] }
+      ],
+      "expectedHardCodes": ["SECTION_CLASH", "TEACHER_UNAVAILABLE"],
+      "expectedSoftCodes": []
+    },
+    {
+      "name": "resource_capacity_exceeded_on_shared_day",
+      "description": "Science Lab (capacity 1) booked by 10-A and 10-B at Period 1 on TUE.",
+      "inputOverrides": {},
+      "placements": [
+        { "id": "p1", "shiftId": "shift_morning", "periodNumber": 1, "blockSpan": 1, "days": ["MON", "TUE"], "sectionIds": ["sec_10a"], "subjectIds": ["sub_lab"], "teacherIds": ["t_1"], "resourceIds": ["res_lab"] },
+        { "id": "p2", "shiftId": "shift_morning", "periodNumber": 1, "blockSpan": 1, "days": ["TUE", "WED"], "sectionIds": ["sec_10b"], "subjectIds": ["sub_lab"], "teacherIds": ["t_2"], "resourceIds": ["res_lab"] }
+      ],
+      "expectedHardCodes": ["RESOURCE_CAPACITY_EXCEEDED"],
+      "expectedSoftCodes": []
+    },
+    {
+      "name": "double_period_crosses_lunch_break",
+      "description": "Block span 2 starting at Period 3 crosses Lunch Break between P3 and P4.",
+      "inputOverrides": {},
+      "placements": [
+        { "id": "p1", "shiftId": "shift_morning", "periodNumber": 3, "blockSpan": 2, "days": ["MON"], "sectionIds": ["sec_10a"], "subjectIds": ["sub_lab"], "teacherIds": ["t_1"], "resourceIds": ["res_lab"] }
+      ],
+      "expectedHardCodes": ["BREAK_SPLIT_VIOLATION"],
+      "expectedSoftCodes": []
+    },
+    {
+      "name": "saturday_only_subject_in_skipped_half_day_period",
+      "description": "Saturday-only subject in Period 5 when half-day Saturday only runs P1-P3 would never run.",
+      "inputOverrides": {},
+      "placements": [
+        { "id": "p1", "shiftId": "shift_morning", "periodNumber": 5, "blockSpan": 1, "days": ["SAT"], "sectionIds": ["sec_10a"], "subjectIds": ["sub_art"], "teacherIds": ["t_1"], "resourceIds": [] }
+      ],
+      "expectedHardCodes": ["SUBJECT_ONLY_IN_SKIPPED_SATURDAY_PERIOD"],
+      "expectedSoftCodes": []
+    },
+    {
+      "name": "half_day_saturday_split_slice_warning_and_pin_violation",
+      "description": "Split slice (Thu-Sat) placed in Period 5 loses Saturday; if pinned to Saturday, fails PINNED_SATURDAY_NOT_MET.",
+      "inputOverrides": {},
+      "placements": [
+        { "id": "p1", "shiftId": "shift_morning", "periodNumber": 5, "blockSpan": 1, "days": ["THU", "FRI", "SAT"], "sectionIds": ["sec_10a"], "subjectIds": ["sub_pe"], "teacherIds": ["t_2"], "resourceIds": ["res_ground"], "requirementId": "req_sat_pin" },
+        { "id": "p2", "shiftId": "shift_morning", "periodNumber": 4, "blockSpan": 1, "days": ["THU", "FRI", "SAT"], "sectionIds": ["sec_10b"], "subjectIds": ["sub_art"], "teacherIds": ["t_1"], "resourceIds": [] }
+      ],
+      "expectedHardCodes": ["PINNED_SATURDAY_NOT_MET"],
+      "expectedSoftCodes": ["HALF_DAY_SATURDAY_SLICE_SKIPPED"]
+    },
+    {
+      "name": "teacher_daily_and_weekly_limits_including_elective",
+      "description": "Mrs. Sharma (max 4/day, max 12/wk) teaches 3 full-week periods (15p/wk > 12) + 2p elective on MON (5 > 4/day).",
+      "inputOverrides": {},
+      "placements": [
+        { "id": "p1", "shiftId": "shift_morning", "periodNumber": 1, "blockSpan": 1, "days": ["MON", "TUE", "WED", "THU", "FRI"], "sectionIds": ["sec_10a"], "subjectIds": ["sub_math"], "teacherIds": ["t_1"], "resourceIds": [] },
+        { "id": "p2", "shiftId": "shift_morning", "periodNumber": 2, "blockSpan": 1, "days": ["MON", "TUE", "WED", "THU", "FRI"], "sectionIds": ["sec_10b"], "subjectIds": ["sub_math"], "teacherIds": ["t_1"], "resourceIds": [] },
+        { "id": "p3", "shiftId": "shift_morning", "periodNumber": 4, "blockSpan": 2, "days": ["MON", "TUE"], "sectionIds": ["sec_10a", "sec_10b"], "subjectIds": ["sub_hin", "sub_san"], "teacherIds": ["t_1"], "resourceIds": [], "electiveGroupId": "eg_1" },
+        { "id": "p4", "shiftId": "shift_morning", "periodNumber": 6, "blockSpan": 1, "days": ["MON"], "sectionIds": ["sec_10a"], "subjectIds": ["sub_art"], "teacherIds": ["t_1"], "resourceIds": [] }
+      ],
+      "expectedHardCodes": ["TEACHER_DAILY_LIMIT_EXCEEDED", "TEACHER_WEEKLY_LIMIT_EXCEEDED"],
+      "expectedSoftCodes": ["TEACHER_MAX_CONSECUTIVE_EXCEEDED"]
+    },
+    {
+      "name": "periods_per_day_not_divisible_by_block_size",
+      "description": "Requirement with periodsPerDay=3 and blockSize=2 must be rejected.",
+      "inputOverrides": {
+        "requirements": [
+          { "id": "req_bad", "sectionId": "sec_10a", "subjectId": "sub_lab", "periodsPerDay": 3, "blockSize": 2, "teacherId": "t_1" }
+        ]
+      },
+      "placements": [],
+      "expectedHardCodes": ["PERIODS_NOT_DIVISIBLE_BY_BLOCK_SIZE"],
+      "expectedSoftCodes": []
+    },
+    {
+      "name": "soft_warnings_break_aware_consecutive",
+      "description": "Mrs. Sharma (maxConsecutive=2) teaches P1, P2, P3 before lunch (3 > 2), and 10-A has back-to-back Math P1 & P2.",
+      "inputOverrides": {},
+      "placements": [
+        { "id": "p1", "shiftId": "shift_morning", "periodNumber": 1, "blockSpan": 1, "days": ["MON"], "sectionIds": ["sec_10a"], "subjectIds": ["sub_math"], "teacherIds": ["t_1"], "resourceIds": [] },
+        { "id": "p2", "shiftId": "shift_morning", "periodNumber": 2, "blockSpan": 1, "days": ["MON"], "sectionIds": ["sec_10a"], "subjectIds": ["sub_math"], "teacherIds": ["t_1"], "resourceIds": [] },
+        { "id": "p3", "shiftId": "shift_morning", "periodNumber": 3, "blockSpan": 1, "days": ["MON"], "sectionIds": ["sec_10b"], "subjectIds": ["sub_math"], "teacherIds": ["t_1"], "resourceIds": [] }
+      ],
+      "expectedHardCodes": [],
+      "expectedSoftCodes": ["TEACHER_MAX_CONSECUTIVE_EXCEEDED", "SAME_SUBJECT_CONSECUTIVE"]
+    },
+    {
+      "name": "stream_sync_block_misaligned",
+      "description": "Two stream subjects sharing the same streamSyncGroupId placed in different periods (P1 vs P2) must fail STREAM_SYNC_MISALIGNED.",
+      "inputOverrides": {},
+      "placements": [
+        { "id": "p1", "shiftId": "shift_morning", "periodNumber": 1, "blockSpan": 1, "days": ["MON", "TUE", "WED", "THU", "FRI"], "sectionIds": ["sec_10a"], "subjectIds": ["sub_math"], "teacherIds": ["t_1"], "resourceIds": [], "streamSyncGroupId": "ssync_11_1" },
+        { "id": "p2", "shiftId": "shift_morning", "periodNumber": 2, "blockSpan": 1, "days": ["MON", "TUE", "WED", "THU", "FRI"], "sectionIds": ["sec_10b"], "subjectIds": ["sub_art"], "teacherIds": ["t_2"], "resourceIds": [], "streamSyncGroupId": "ssync_11_1" }
+      ],
+      "expectedHardCodes": ["STREAM_SYNC_MISALIGNED"],
+      "expectedSoftCodes": []
+    }
+  ]
+}

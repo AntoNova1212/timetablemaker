@@ -1,0 +1,15 @@
+School,Bharati Vidya Mandir Senior Secondary School,Academic Year,2026-27
+Class/Section,10-A,Shift,Morning Shift (Classes 5-10)
+Class Teacher,Mr. Suresh Iyer 1,Week,Week A
+
+Slot,Time,MON,TUE,WED,THU,FRI,SAT
+Morning Assembly,07:45-08:00,MORNING ASSEMBLY,MORNING ASSEMBLY,MORNING ASSEMBLY,MORNING ASSEMBLY,MORNING ASSEMBLY,MORNING ASSEMBLY
+Period 1,08:00-08:40,Social Science (MT1),Social Science (MT1),Social Science (MT1),Social Science (MT1),Social Science (MT1),Computer Science (MC1)
+Period 2,08:40-09:20,Computer Science (MC1),Art & Music (AR2) [Art & Music Studio],2nd Lang (HIN/SAN/FRE),Computer Science (MC1),Mathematics (MM1),FREE
+Period 3,09:20-10:00,Science Practical (MS1) [Composite Science Lab] {2P},English (ME4),Mathematics (MM1),Science (MS1),Physical Education (PG1) [Sports Ground],FREE
+Period 4,10:00-10:40,Science Practical (MS1) [Composite Science Lab] {2P},Mathematics (MM1),Science (MS1),Mathematics (MM1),English (ME4),FREE
+Lunch Break,10:40-11:10,LUNCH BREAK,LUNCH BREAK,LUNCH BREAK,LUNCH BREAK,LUNCH BREAK,LUNCH BREAK
+Period 5,11:10-11:50,Mathematics (MM1),Computer Lab (MC1) [Computer Lab] {2P},English (ME4),Mathematics (MM1),Science (MS1),-
+Period 6,11:50-12:30,Art & Music (AR2) [Art & Music Studio],Computer Lab (MC1) [Computer Lab] {2P},2nd Lang (HIN/SAN/FRE),Physical Education (PE2) [Sports Ground],Mathematics (MM1),-
+Period 7,12:30-13:10,Science (MS1),2nd Lang (HIN/SAN/FRE),Physical Education (PG1) [Sports Ground],English (ME4),2nd Lang (HIN/SAN/FRE),-
+Period 8,13:10-13:50,English (ME4),Science (MS1),Science (MS1),2nd Lang (HIN/SAN/FRE),English (ME4),-

@@ -1,0 +1,23 @@
+School,Bharati Vidya Mandir Senior Secondary School,Academic Year,2026-27
+Teacher,Coach Vikram Singh (PE1),Type,Full-Time
+Weekly Load,30 / 34,Max/Day,6
+
+Shift,Slot,Time,Mon,Tue,Wed,Thu,Fri,Sat
+Morning Shift (Classes 5-10),Period 1,08:00-08:40,Free,Free,Free,Free,Free,Free
+Morning Shift (Classes 5-10),Period 2,08:40-09:20,6-A - Physical Education [Sports Ground],6-A - Physical Education [Sports Ground],6-A - Physical Education [Sports Ground],5-A - Physical Education [Sports Ground],5-A - Physical Education [Sports Ground],5-A - Physical Education [Sports Ground]
+Morning Shift (Classes 5-10),Period 3,09:20-10:00,Free,Free,Free,Free,Free,Free
+Morning Shift (Classes 5-10),Period 4,10:00-10:40,Free,Free,Free,5-B - Physical Education [Sports Ground],5-B - Physical Education [Sports Ground],5-B - Physical Education [Sports Ground]
+Morning Shift (Classes 5-10),Period 5,11:10-11:50,5-C - Physical Education [Sports Ground],5-C - Physical Education [Sports Ground],5-C - Physical Education [Sports Ground],Free,Free,-
+Morning Shift (Classes 5-10),Period 6,11:50-12:30,6-C - Physical Education [Sports Ground],6-C - Physical Education [Sports Ground],6-C - Physical Education [Sports Ground],Free,Free,-
+Morning Shift (Classes 5-10),Period 7,12:30-13:10,Free,Free,Free,Free,Free,-
+Morning Shift (Classes 5-10),Period 8,13:10-13:50,6-B - Physical Education [Sports Ground],6-B - Physical Education [Sports Ground],6-B - Physical Education [Sports Ground],Free,Free,-
+Afternoon Shift (Classes 1-4),Period 1,13:25-14:00,Free,Free,Free,Free,Free,Free
+Afternoon Shift (Classes 1-4),Period 2,14:00-14:35,Free,Free,Free,Free,Free,Free
+Afternoon Shift (Classes 1-4),Period 3,14:35-15:10,Free,Free,Free,1-B - Physical Education [Sports Ground],1-B - Physical Education [Sports Ground],1-B - Physical Education [Sports Ground]
+Afternoon Shift (Classes 1-4),Period 4,15:10-15:45,1-C - Physical Education [Sports Ground],1-C - Physical Education [Sports Ground],1-C - Physical Education [Sports Ground],1-A - Physical Education [Sports Ground],1-A - Physical Education [Sports Ground],1-A - Physical Education [Sports Ground]
+Afternoon Shift (Classes 1-4),Period 5,16:10-16:45,Free,Free,2-A - Physical Education [Sports Ground],2-A - Physical Education [Sports Ground],2-A - Physical Education [Sports Ground],-
+Afternoon Shift (Classes 1-4),Period 6,16:45-17:20,Free,Free,Free,Free,Free,-
+Afternoon Shift (Classes 1-4),Period 7,17:20-17:55,Free,Free,Free,Free,Free,-
+Afternoon Shift (Classes 1-4),Period 8,17:55-18:30,Free,Free,Free,Free,Free,-
+
+Daily Total,,,5,5,6,5,5,4
